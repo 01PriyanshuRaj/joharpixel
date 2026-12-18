@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="canonical" href="https://joharpixel.com/" />
+    <meta
+      name="description"
+      content="JoharPixel delivers website development, networking solutions, data analytics, automation and digital marketing for growing businesses."
+    />
+    <meta
+      name="keywords"
+      content="JoharPixel, website development, networking solutions, Power BI, Excel automation, SEO, digital marketing"
+    />
+    <meta name="author" content="JoharPixel" />
+    <meta name="theme-color" content="#080b18" />
+
+    <!-- Favicon (SVG) -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%239274ff'/%3E%3Cstop offset='100%25' stop-color='%234d8cff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fff' font-family='sans-serif' font-weight='700' font-size='34'%3EJ.%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta
+      property="og:title"
+      content="JoharPixel | Technology That Moves Business Forward"
+    />
+    <meta
+      property="og:description"
+      content="Web, networking, analytics and digital growth solutions under one roof."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://joharpixel.com" />
+    <meta property="og:image" content="https://joharpixel.com/og-preview.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="JoharPixel | IT Solutions & Digital Growth"
+    />
+    <meta
+      name="twitter:description"
+      content="Web, networking, analytics and digital growth solutions under one roof."
+    />
+
+    <title>JoharPixel | IT Solutions & Digital Growth</title>
+
+    <!-- JSON-LD Schema Markup -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "JoharPixel",
+        "description": "IT solutions and digital services company offering website development, networking solutions, data analytics, automation, and digital marketing.",
+        "telephone": "+91-9234592949",
+        "areaServed": "IN",
+        "url": "https://joharpixel.com"
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+      defer
+    ></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="site-progress" id="siteProgress"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
+      <nav class="navbar container" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="JoharPixel home">
+          <span class="brand-mark">J<span>.</span></span>
+          <span class="brand-name">Johar<span>Pixel</span></span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span></span><span></span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a class="nav-link active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#services">Services</a></li>
+          <li><a class="nav-link" href="#work">Why JoharPixel</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="nav-cta magnetic" href="#contact"
+          >Let's Talk <span>↗</span></a
+        >
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-grid container">
+          <div class="hero-copy reveal">
+            <div class="eyebrow">
+              <span class="status-dot"></span> YOUR DIGITAL & TECHNOLOGY PARTNER
+            </div>
+            <h1>
+              Technology that<br />moves business
+              <span class="gradient-text" id="heroWord">forward.</span>
+            </h1>
+            <p class="hero-description">
+              We build digital experiences, connect your infrastructure, turn
+              data into decisions and help your brand grow online.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="button button-primary magnetic"
+                >Start a project <span>↗</span></a
+              >
+              <!-- Mobile-only WhatsApp Button -->
+              <a
+                href="https://wa.me/919234592949?text=Hi%20JoharPixel%2C%20I%20would%20like%20to%20discuss%20a%20project."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="button button-whatsapp mobile-only-wa"
+                aria-label="Chat on WhatsApp"
+              >
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.453.797 3.094 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.094c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.328-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .453-.078.703.531.266.641.891 2.172.969 2.328.078.156.125.344.031.547-.094.203-.156.328-.313.5-.156.172-.328.391-.469.516-.156.156-.313.328-.141.641.188.313.813 1.344 1.75 2.172 1.203 1.078 2.219 1.406 2.531 1.563.313.156.5.125.688-.078.188-.219.797-.922 1.016-1.234.219-.313.422-.266.719-.156.297.109 1.875.891 2.203 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"
+                  />
+                </svg>
+                WhatsApp Us
+              </a>
+              <a href="#services" class="button button-ghost"
+                >Explore services <span>↓</span></a
+              >
+            </div>
+            <div class="hero-note">
+              <span class="note-line"></span> One partner. Four ways to grow.
+            </div>
+          </div>
+
+          <div
+            class="hero-art reveal"
+            aria-label="Abstract digital technology illustration"
+          >
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+            <div class="core-glow"></div>
+            <div class="hero-core">
+              <div class="core-symbol">J<span>.</span></div>
+              <div class="core-caption">IDEAS INTO IMPACT</div>
+            </div>
+            <div class="float-card float-card-one">
+              <span class="mini-icon">⌘</span
+              ><span><b>Web</b><small>Digital experiences</small></span>
+            </div>
+            <div class="float-card float-card-two">
+              <span class="mini-icon cyan">⌁</span
+              ><span><b>Network</b><small>Connected systems</small></span>
+            </div>
+            <div class="float-card float-card-three">
+              <span class="mini-icon violet">▥</span
+              ><span><b>Analytics</b><small>Smarter decisions</small></span>
+            </div>
+            <div class="spark spark-one"></div>
+            <div class="spark spark-two"></div>
+            <div class="spark spark-three"></div>
+          </div>
+        </div>
+        <div class="hero-bottom container">
+          <span>SCROLL TO EXPLORE</span><span class="scroll-line"></span
+          ><span>01 / 04</span>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Our capabilities">
+        <div class="container trust-inner">
+          <span>CREATIVE THINKING</span><i></i><span>TECHNICAL EXPERTISE</span
+          ><i></i><span>BUSINESS-FOCUSED</span><i></i
+          ><span>RELIABLE SUPPORT</span>
+        </div>
+      </section>
+
+      <section class="about section section-pad" id="about">
+        <div class="container about-layout">
+          <div class="section-kicker reveal">
+            <span>01 / ABOUT JOHARPIXEL</span>
+            <div class="kicker-line"></div>
+          </div>
+          <div class="about-content reveal">
+            <h2>
+              We make technology<br />work
+              <span class="gradient-text">for you.</span>
+            </h2>
+            <p class="section-lead">
+              JoharPixel is an IT solutions and digital services company helping
+              businesses establish, manage and grow their digital presence.
+            </p>
+            <p class="muted">
+              From a professional website to a dependable network, from clear
+              business reports to stronger online visibility — we bring
+              practical technology and creative thinking together.
+            </p>
+            <a class="text-link" href="#contact"
+              >Let's build something meaningful <span>↗</span></a
+            >
+          </div>
+          <div class="about-stat reveal">
+            <div class="stat-orb">
+              <span>4</span><small>CORE<br />VERTICALS</small>
+            </div>
+            <p>Integrated services for your next stage of growth.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section section-pad" id="services">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div class="section-kicker">
+              <span>02 / WHAT WE DO</span>
+              <div class="kicker-line"></div>
+            </div>
+            <div class="heading-row">
+              <h2>
+                Solutions built<br />around
+                <span class="gradient-text">your business.</span>
+              </h2>
+              <p class="muted">
+                The right mix of technology, creativity and support — tailored
+                to what your business needs.
+              </p>
+            </div>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card reveal">
+              <div class="service-top">
+                <span class="service-number">01</span
+                ><span class="service-icon">✳</span>
+              </div>
+              <h3>Website<br />Development</h3>
+              <p>
+                Professional, responsive websites designed to make your business
+                stand out and convert visitors into customers.
+              </p>
+              <ul class="service-list">
+                <li>Business Website</li>
+                <li>E-commerce Website</li>
+                <li>School / College Website</li>
+                <li>Portfolio Website</li>
+                <li>Landing Page</li>
+                <li>Website Maintenance</li>
+              </ul>
+              <a
+                href="#contact"
+                class="card-link"
+                data-service="Website Development"
+                >Discuss this service <span>↗</span></a
+              >
+              <div class="card-glow"></div>
+            </article>
+
+            <article class="service-card reveal">
+              <div class="service-top">
+                <span class="service-number">02</span
+                ><span class="service-icon cyan-icon">⌁</span>
+              </div>
+              <h3>Networking<br />Solutions</h3>
+              <p>
+                Reliable network planning, setup and configuration to keep your
+                people, devices and locations connected.
+              </p>
+              <ul class="service-list">
+                <li>LAN / WAN Setup</li>
+                <li>Router & Switch Configuration</li>
+                <li>Wi-Fi Installation</li>
+                <li>Firewall Configuration</li>
+                <li>Network Monitoring</li>
+                <li>Fiber Optic Networking</li>
+              </ul>
+              <a
+                href="#contact"
+                class="card-link"
+                data-service="Networking Solutions"
+                >Discuss this service <span>↗</span></a
+              >
+              <div class="card-glow"></div>
+            </article>
+
+            <article class="service-card reveal">
+              <div class="service-top">
+                <span class="service-number">03</span
+                ><span class="service-icon violet-icon">▥</span>
+              </div>
+              <h3>Data Analytics<br />& Automation</h3>
+              <p>
+                Turn scattered information into useful insights and automate
+                repetitive work with practical data solutions.
+              </p>
+              <ul class="service-list">
+                <li>Power BI Dashboard</li>
+                <li>Excel Automation</li>
+                <li>MIS Reporting</li>
+                <li>SQL Database Management</li>
+                <li>Business Reports</li>
+                <li>Workflow Automation</li>
+              </ul>
+              <a
+                href="#contact"
+                class="card-link"
+                data-service="Data Analytics & Automation"
+                >Discuss this service <span>↗</span></a
+              >
+              <div class="card-glow"></div>
+            </article>
+
+            <article class="service-card reveal">
+              <div class="service-top">
+                <span class="service-number">04</span
+                ><span class="service-icon pink-icon">◎</span>
+              </div>
+              <h3>Digital<br />Marketing</h3>
+              <p>
+                Build awareness, reach the right audience and create a
+                consistent digital presence for your brand.
+              </p>
+              <ul class="service-list">
+                <li>Search Engine Optimization (SEO)</li>
+                <li>Google Business Profile</li>
+                <li>Social Media Management</li>
+                <li>Google Ads</li>
+                <li>Social Media Creatives</li>
+              </ul>
+              <a
+                href="#contact"
+                class="card-link"
+                data-service="Digital Marketing"
+                >Discuss this service <span>↗</span></a
+              >
+              <div class="card-glow"></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="process section section-pad" id="work">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div class="section-kicker">
+              <span>03 / HOW WE WORK</span>
+              <div class="kicker-line"></div>
+            </div>
+            <div class="heading-row">
+              <h2>
+                Clear process.<br /><span class="gradient-text"
+                  >Better outcomes.</span
+                >
+              </h2>
+              <p class="muted">
+                A straightforward approach that keeps your goals, timelines and
+                priorities at the centre.
+              </p>
+            </div>
+          </div>
+          <div class="process-grid">
+            <div class="process-item reveal">
+              <span>01</span>
+              <div class="process-icon">⌕</div>
+              <h3>Understand</h3>
+              <p>
+                We listen, learn about your business and define the actual
+                requirement.
+              </p>
+            </div>
+            <div class="process-item reveal">
+              <span>02</span>
+              <div class="process-icon">✧</div>
+              <h3>Plan & Create</h3>
+              <p>
+                We recommend the right approach and build a solution around your
+                goals.
+              </p>
+            </div>
+            <div class="process-item reveal">
+              <span>03</span>
+              <div class="process-icon">⌘</div>
+              <h3>Deliver</h3>
+              <p>
+                We test carefully, share progress and deliver a solution ready
+                to use.
+              </p>
+            </div>
+            <div class="process-item reveal">
+              <span>04</span>
+              <div class="process-icon">↗</div>
+              <h3>Support & Grow</h3>
+              <p>
+                We stay available for improvements, maintenance and ongoing
+                support.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="faq section section-pad" id="faq">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div class="section-kicker">
+              <span>03.5 / COMMON QUESTIONS</span>
+              <div class="kicker-line"></div>
+            </div>
+            <div class="heading-row">
+              <h2>
+                Questions you might<br /><span class="gradient-text"
+                  >have in mind.</span
+                >
+              </h2>
+              <p class="muted">
+                Quick, transparent answers about how we work, pricing and
+                ongoing support.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item reveal" open>
+              <summary>
+                How long does it take to build a website? <span>+</span>
+              </summary>
+              <p>
+                A standard business or portfolio website usually takes 7–10 days
+                once we receive your content and requirements. E-commerce or
+                custom projects take 2–3 weeks.
+              </p>
+            </details>
+
+            <details class="faq-item reveal">
+              <summary>
+                Who owns the domain and hosting after launch? <span>+</span>
+              </summary>
+              <p>
+                You do. Domain and hosting are always registered in your name so
+                you have 100% ownership and full control at all times.
+              </p>
+            </details>
+
+            <details class="faq-item reveal">
+              <summary>
+                Do you provide support after the project is delivered?
+                <span>+</span>
+              </summary>
+              <p>
+                Yes. Every project includes 15 days of free post-launch bug-fix
+                support. For regular updates, monitoring, or reporting, we also
+                offer affordable monthly AMC plans.
+              </p>
+            </details>
+
+            <details class="faq-item reveal">
+              <summary>
+                Can we combine multiple services like Website + Networking or
+                Data? <span>+</span>
+              </summary>
+              <p>
+                Absolutely. Most of our clients prefer bundled packages (for
+                example, Website + Google Business Profile, or Office Wi-Fi +
+                Power BI/Excel Automation) so they only deal with one reliable
+                partner.
+              </p>
+            </details>
+
+            <details class="faq-item reveal">
+              <summary>
+                Do you work with clients outside your city? <span>+</span>
+              </summary>
+              <p>
+                Yes, we handle websites, Power BI/Excel automation, and digital
+                marketing remotely for clients across India, while also
+                providing on-site networking setup locally.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="cta-band section">
+        <div class="container cta-inner reveal">
+          <div>
+            <span class="eyebrow">HAVE AN IDEA IN MIND?</span>
+            <h2>
+              Let's turn your next<br />big idea into
+              <span class="gradient-text">reality.</span>
+            </h2>
+          </div>
+          <a href="#contact" class="button button-primary magnetic"
+            >Tell us about it <span>↗</span></a
+          >
+          <div class="cta-decoration"></div>
+        </div>
+      </section>
+
+      <section class="contact section section-pad" id="contact">
+        <div class="container contact-layout">
+          <div class="contact-copy reveal">
+            <div class="section-kicker">
+              <span>04 / GET IN TOUCH</span>
+              <div class="kicker-line"></div>
+            </div>
+            <h2>
+              Let's talk about<br /><span class="gradient-text"
+                >what's next.</span
+              >
+            </h2>
+            <p class="muted">
+              Tell us a little about your requirement. We'll get back to you to
+              discuss the next steps.
+            </p>
+            <div class="contact-points">
+              <a href="tel:+919234592949" class="contact-point-item">
+                <span class="contact-point-icon">☎</span>
+                <span
+                  ><small>PHONE / WHATSAPP</small><b>+91 92345 92949</b></span
+                >
+              </a>
+              <a href="mailto:joharpixel@gmail.com" class="contact-point-item">
+                <span class="contact-point-icon">↗</span>
+                <span><small>EMAIL</small><b>joharpixel@gmail.com</b></span>
+              </a>
+              <div class="contact-point-item">
+                <span class="contact-point-icon">⌖</span>
+                <span><small>LOCATION</small><b>India</b></span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm">
+            <div class="form-heading">
+              <h3>Start a conversation</h3>
+              <span>We'd love to hear from you.</span>
+            </div>
+            <!-- Honeypot field for spam bots -->
+            <input
+              type="text"
+              name="website_url"
+              id="honeypot"
+              class="hp-field"
+              tabindex="-1"
+              autocomplete="off"
+              aria-hidden="true"
+            />
+
+            <div class="form-row">
+              <label
+                >Your name<input
+                  type="text"
+                  name="name"
+                  id="name"
+                  placeholder="Enter your name"
+                  minlength="2"
+                  required
+              /></label>
+              <label
+                >Email address<input
+                  type="email"
+                  name="email"
+                  id="email"
+                  placeholder="you@example.com"
+                  required
+              /></label>
+            </div>
+
+            <div class="form-row">
+              <label
+                >Mobile number<input
+                  type="tel"
+                  name="phone"
+                  id="phone"
+                  placeholder="+91 98765 43210"
+                  pattern="[0-9+\s\-]{10,15}"
+                  required
+              /></label>
+              <label
+                >What do you need help with?
+                <select name="service" id="service" required>
+                  <option value="" disabled selected>Select a service</option>
+                  <option>Website Development</option>
+                  <option>Networking Solutions</option>
+                  <option>Data Analytics & Automation</option>
+                  <option>Digital Marketing</option>
+                  <option>Other / Not sure</option>
+                </select>
+              </label>
+            </div>
+
+            <label
+              >Tell us about your project<textarea
+                name="message"
+                id="message"
+                rows="4"
+                minlength="10"
+                placeholder="Share your goals, requirements or questions..."
+                required
+              ></textarea>
+            </label>
+            <button
+              class="button button-primary submit-button"
+              id="submitBtn"
+              type="submit"
+            >
+              Send enquiry <span>↗</span>
+            </button>
+            <p class="form-message" id="formMessage" aria-live="polite"></p>
+            <p class="form-footnote">
+              Your information will only be used to respond to your enquiry.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="#home"
+            ><span class="brand-mark">J<span>.</span></span
+            ><span class="brand-name">Johar<span>Pixel</span></span></a
+          >
+          <p>
+            Technology, creativity and clarity<br />for businesses ready to
+            grow.
+          </p>
+          <div class="footer-socials" aria-label="Social media links">
+            <a
+              href="https://wa.me/919234592949"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp"
+              class="social-icon wa-icon"
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.453.797 3.094 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.094c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.328-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .453-.078.703.531.266.641.891 2.172.969 2.328.078.156.125.344.031.547-.094.203-.156.328-.313.5-.156.172-.328.391-.469.516-.156.156-.313.328-.141.641.188.313.813 1.344 1.75 2.172 1.203 1.078 2.219 1.406 2.531 1.563.313.156.5.125.688-.078.188-.219.797-.922 1.016-1.234.219-.313.422-.266.719-.156.297.109 1.875.891 2.203 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"
+                />
+              </svg>
+            </a>
+            <a
+              href="https://instagram.com/joharpixel"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+              class="social-icon ig-icon"
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                />
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/company/joharpixel/"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn"
+              class="social-icon li-icon"
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-nav">
+          <h4>Explore</h4>
+          <a href="#about">About</a><a href="#services">Services</a
+          ><a href="#work">Our approach</a><a href="#contact">Contact</a>
+        </div>
+        <div class="footer-nav">
+          <h4>Our services</h4>
+          <a href="#services">Website Development</a
+          ><a href="#services">Networking Solutions</a
+          ><a href="#services">Data & Automation</a
+          ><a href="#services">Digital Marketing</a>
+        </div>
+        <div class="footer-connect">
+          <h4>Have a project?</h4>
+          <a class="footer-email" href="#contact"
+            >Let's make it happen <span>↗</span></a
+          >
+          <p>India · Working with clients locally and online</p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="year"></span> JoharPixel. All rights reserved.</span
+        ><a href="#top">Back to top ↑</a
+        ><span>Designed with intent. Built for growth.</span>
+      </div>
+    </footer>
+
+    <button
+      class="back-to-top"
+      id="backToTop"
+      type="button"
+      aria-label="Back to top"
+    >
+      ↑
+    </button>
+  </body>
+</html>
